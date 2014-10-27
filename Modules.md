@@ -4,36 +4,36 @@ I'm also often asked "What module should I use for X?".
 
 This page is my attempt to solve both of these problems, by maintaining a public list of all the modules I like.
 
-h2. HTTP
+## HTTP
 
-h3. Client
+### Client
 
 * request
 * primus (websockets)
 
-h3. Server
+### Server
 
 * express
 * primus (websockets)
 
-h2. CLI
+## CLI
 
-h3. Argument Parsing
+### Argument Parsing
 
 * yargs
 * commander
 
-h2. External Services
+## External Services
 
 * mysql
 * amqp
 * AMQPea
 
-h3. Misc
+### Misc
 
 * chalk
 
-h2. Testing
+## Testing
 
 * mocha
 * sinon
