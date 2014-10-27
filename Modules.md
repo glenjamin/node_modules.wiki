@@ -23,15 +23,15 @@ This page is my attempt to solve both of these problems, by maintaining a public
 * yargs
 * commander
 
+### Misc
+
+* chalk
+
 ## External Services
 
 * mysql
 * amqp
 * AMQPea
-
-### Misc
-
-* chalk
 
 ## Testing
 
