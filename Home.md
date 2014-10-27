@@ -4,6 +4,11 @@ I'm also often asked "What module should I use for X?".
 
 This page is my attempt to solve both of these problems, by maintaining a public list of all the modules I like.
 
+## Utility Belts
+
+* lodash
+* async
+
 ## HTTP
 
 ### Client
